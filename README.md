@@ -52,8 +52,8 @@ end Ankit_Gumaste;
 ## `Expertise`
 
 ```
-RTL Design & Synthesis     ████████████████░░░░  Advanced
-FPGA Implementation        ████████████████░░░░  Advanced
+RTL Design & Synthesis     ██████████████░░░░░░  Proficient
+FPGA Implementation        ██████████████░░░░░░  Proficient
 Tcl Automation             ██████████████░░░░░░  Proficient
 Verification / Testbenches ████████░░░░░░░░░░░░  Basic
 ```
