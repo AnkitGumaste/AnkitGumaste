@@ -24,10 +24,8 @@ For my background, experience and publications, visit my website:
 
 | Area | What you'll find |
 |---|---|
-| **RTL design** | Hardware blocks written in HDL |
-| **Verification** | Testbenches and verification of bus designs |
-| **ASIC flow** | Taking an RTL design through to a GDSII layout |
-| **DSP** | Signal and image processing algorithms |
+| **RTL design** | Will be updated soon|
+| **DSP** | Will be updated soon |
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -83,7 +81,6 @@ For my background, experience and publications, visit my website:
 ## Tools I use
 
 ![VHDL](https://img.shields.io/badge/VHDL-5B8CFF?style=flat-square&labelColor=0F1626)
-![Verilog](https://img.shields.io/badge/Verilog-5B8CFF?style=flat-square&labelColor=0F1626)
 ![Vivado](https://img.shields.io/badge/Xilinx%20Vivado-F2706B?style=flat-square&logo=xilinx&logoColor=white&labelColor=0F1626)
 ![MATLAB](https://img.shields.io/badge/MATLAB%20%2F%20Octave-F2706B?style=flat-square&labelColor=0F1626)
 ![Tcl](https://img.shields.io/badge/Tcl-F6B351?style=flat-square&labelColor=0F1626)
