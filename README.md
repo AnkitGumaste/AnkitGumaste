@@ -34,16 +34,15 @@ For my background, experience and publications, visit my website:
 ## Repositories
 
 <!--REPOS:START-->
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 **[JPEG_Compression](https://github.com/AnkitGumaste/JPEG_Compression)**
 <br/>No description yet.
 <br/>`MATLAB`
 
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 <!--REPOS:END-->
