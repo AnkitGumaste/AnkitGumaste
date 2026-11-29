@@ -34,6 +34,7 @@ For my background, experience and publications, visit my website:
 ## Repositories
 
 <!--REPOS:START-->
+<a href="https://github.com/AnkitGumaste/VHDL_RTL_Library"><img src="assets/cards/VHDL_RTL_Library-9519429f.svg" width="49%" alt="VHDL_RTL_Library: no description yet" /></a>
 <a href="https://github.com/AnkitGumaste/JPEG_Compression"><img src="assets/cards/JPEG_Compression-24689861.svg" width="49%" alt="JPEG_Compression: no description yet" /></a>
 <!--REPOS:END-->
 
