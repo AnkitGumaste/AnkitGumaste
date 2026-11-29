@@ -59,10 +59,14 @@ def render(repos):
     if not picked:
         return "Repos will show up here soon."
     cells = [card(r) for r in picked]
-    if len(cells) % 2:
-        cells.append('<td width="50%"></td>')
-    rows = ["<tr>\n" + "\n".join(cells[i:i + 2]) + "\n</tr>" for i in range(0, len(cells), 2)]
-    return "<table>\n" + "\n".join(rows) + "\n</table>"
+    if len(cells) % 2:  # a lone last card spans the full row instead of leaving an empty bordered cell
+        cells[-1] = cells[-1].replace('<td width="50%"', '<td colspan="2"', 1)
+    rows, i = [], 0
+    while i < len(cells):
+        n = 1 if 'colspan="2"' in cells[i] else 2
+        rows.append("<tr>\n" + "\n".join(cells[i:i + n]) + "\n</tr>")
+        i += n
+    return '<table width="100%">\n' + "\n".join(rows) + "\n</table>"
 
 
 def main():
