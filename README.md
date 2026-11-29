@@ -34,17 +34,7 @@ For my background, experience and publications, visit my website:
 ## Repositories
 
 <!--REPOS:START-->
-<table width="100%">
-<tr>
-<td colspan="2" valign="top">
-
-**[JPEG_Compression](https://github.com/AnkitGumaste/JPEG_Compression)**
-<br/>No description yet.
-<br/>`MATLAB`
-
-</td>
-</tr>
-</table>
+<a href="https://github.com/AnkitGumaste/JPEG_Compression"><img src="assets/cards/JPEG_Compression-24689861.svg" width="49%" alt="JPEG_Compression: no description yet" /></a>
 <!--REPOS:END-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
