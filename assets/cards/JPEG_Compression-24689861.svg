@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 132" width="480" height="132" role="img" aria-label="JPEG_Compression">
+<defs><clipPath id="c"><rect width="480" height="132" rx="14"/></clipPath></defs>
+<style>
+.n{font:700 19px 'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif;fill:#F3F6FF}
+.d{font:400 14px 'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif;fill:#9AA8CC}
+.m{font:500 12px 'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace;fill:#C7D2F0}
+.dim{fill:#6E7BA3}
+</style>
+<g clip-path="url(#c)"><rect width="480" height="132" fill="#0F1626"/><rect width="5" height="132" fill="#E16737"/></g>
+<rect x=".5" y=".5" width="479" height="131" rx="14" fill="none" stroke="#5B8CFF" stroke-opacity=".35"/>
+<text class="n" x="24" y="36">JPEG_Compression</text>
+<text class="d dim" x="24" y="62">No description yet</text>
+<circle cx="29" cy="111" r="5" fill="#E16737"/><text class="m" x="40" y="115">MATLAB</text>
+</svg>
